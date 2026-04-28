@@ -59,22 +59,26 @@ La aplicación simula la comunicación con un servidor utilizando asincronismo (
 ## 🖥️ Evidencia del funcionamiento
 
 ### 📷 Interfaz inicial
-(<img width="547" height="300" alt="image" src="https://github.com/user-attachments/assets/53394b46-db8d-4d1b-8215-ffcae7b96e32" />)
+(<img width="547" height="300" alt="image" src="https://github.com/user-attachments/assets/53394b46-db8d-4d1b-8215-ffcae7b96e32" />
+)
 
 ---
 
 ### ➕ Agregar tarea
-(<img width="520" height="352" alt="image" src="https://github.com/user-attachments/assets/0d3ea149-09cc-4048-88a9-8cc6cc079c5a" />)
+(<img width="520" height="352" alt="image" src="https://github.com/user-attachments/assets/0d3ea149-09cc-4048-88a9-8cc6cc079c5a" />
+)
 
 ---
 
 ### ❌ Eliminar tarea
-(<img width="522" height="338" alt="image" src="https://github.com/user-attachments/assets/9d9b2a8d-862d-4275-a642-39ab80958e7f" />)
+(<img width="522" height="338" alt="image" src="https://github.com/user-attachments/assets/9d9b2a8d-862d-4275-a642-39ab80958e7f" />
+)
 
 ---
 
 ### ⚠️ Error y rollback
-(<img width="638" height="533" alt="image" src="https://github.com/user-attachments/assets/73f02321-5e66-4114-b405-d366c24995af" />)
+(<img width="638" height="533" alt="image" src="https://github.com/user-attachments/assets/73f02321-5e66-4114-b405-d366c24995af" />
+)
 
 ---
 
